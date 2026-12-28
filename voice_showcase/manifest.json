@@ -1,0 +1,72 @@
+[
+  {
+    "file": "01_nord_elder_grandpa.mp3",
+    "label": "One. Old Nord Grandpa.",
+    "voice": "en-GB-OliverNeural",
+    "duration_s": 10.8,
+    "line": "Close the timber bolts before the wind dies, little ones. Something older than winter walks past the Quicksilver ridge tonight."
+  },
+  {
+    "file": "02_dark_narrator_cain.mp3",
+    "label": "Two. Dark Narrator.",
+    "voice": "en-US-ChristopherNeural",
+    "duration_s": 9.7,
+    "line": "The town slept beneath the silver moon. Nobody heard the claws scraping the frost... until the lanterns went out."
+  },
+  {
+    "file": "03_young_nord_woman.mp3",
+    "label": "Three. Young Nord Woman.",
+    "voice": "en-IE-EmilyNeural",
+    "duration_s": 9.5,
+    "line": "My father forged the iron gates of Dawnstar himself. Whatever tore through them last night... was no bear."
+  },
+  {
+    "file": "04_child_whisper_scared.mp3",
+    "label": "Four. Scared Child.",
+    "voice": "en-US-AnaNeural",
+    "duration_s": 9.9,
+    "line": "Grandpa... I heard something breathing outside the window. It sounded like a wolf, but it stood up tall."
+  },
+  {
+    "file": "05_tavern_bard_warm.mp3",
+    "label": "Five. Warm Tavern Innkeeper.",
+    "voice": "en-IE-ConnorNeural",
+    "duration_s": 7.3,
+    "line": "Step closer to the hearth, traveler! Have a mug of spiced mead and leave the howling to the Sea of Ghosts."
+  },
+  {
+    "file": "06_cold_hunter_silverhand.mp3",
+    "label": "Six. Grim Monster Hunter.",
+    "voice": "en-US-EricNeural",
+    "duration_s": 9.5,
+    "line": "Silver bites deeper than steel. Check your bolts, stay near the fire, and never turn your back on the pines."
+  },
+  {
+    "file": "07_sinister_villain_judge.mp3",
+    "label": "Seven. Sinister Villain.",
+    "voice": "en-US-RogerNeural",
+    "duration_s": 9.4,
+    "line": "Men spend their whole lives building walls against the dark... only to forget they invited the wolf inside."
+  },
+  {
+    "file": "08_ghost_spirit_echo.mp3",
+    "label": "Eight. Haunting Spirit.",
+    "voice": "en-GB-HollieNeural",
+    "duration_s": 8.5,
+    "line": "Turn back while the snow still remembers your name. The beast of the Pale never forgets a scent."
+  },
+  {
+    "file": "09_feral_beast_whisper.mp3",
+    "label": "Nine. Feral Beast Voice.",
+    "voice": "en-US-SteffanNeural",
+    "duration_s": 8.1,
+    "line": "Once... I walked on two legs, just like you. Now... I only hunt."
+  },
+  {
+    "file": "10_epic_trailer_announcer.mp3",
+    "label": "Ten. Epic Trailer Voice.",
+    "voice": "en-AU-WilliamMultilingualNeural",
+    "duration_s": 7.3,
+    "line": "In the frozen north... where the fire fades... one city will learn the price of the blood moon."
+  }
+]
